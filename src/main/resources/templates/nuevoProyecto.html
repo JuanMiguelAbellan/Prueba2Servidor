@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuevo Proyecto</title>
+    <link rel="stylesheet" type="text/css" href="/styles.css" >
+</head>
+<body>
+<div th:replace="~{fragments/nav}"></div>
+<form method="post" action="/proyectos/save">
+    <label>Nombre</label>
+    <input type="text" name="nombre">
+    <button>Guardar Proyecto</button>
+</form>
+</body>
+</html>

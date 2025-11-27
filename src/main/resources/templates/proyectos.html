@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyectos</title>
+    <link rel="stylesheet" type="text/css" href="/styles.css" >
+</head>
+<body>
+<div th:replace="~{fragments/nav}"></div>
+<h1>Proyectos</h1>
+<ul th:each="p : ${proyectos}">
+    <li><a th:text="${p.nombre}" th:href="@{/proyectos/{id}(id = ${p.id})}"></a></li>
+</ul>
+</body>
+</html>
